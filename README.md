@@ -37,26 +37,35 @@ flowchart TD
 ## Estructura del Proyecto
 
 ```text
-.
+CURSO_AI_ENGINEERING_ENTREGA_FINAL/
 ├── app/
 │   ├── agents/
 │   │   ├── analyst_agent.py
 │   │   └── research_agent.py
+│   ├── __init__.py
 │   ├── graph.py
 │   ├── hitl.py
 │   ├── main.py
 │   ├── observability.py
 │   ├── state.py
 │   └── worker.py
-├── src/
-│   └── hybrid_retriever.py
 ├── data/
 │   └── dberrors.csv
-├── Dockerfile
-├── docker-compose.yml
-├── load_test.py
+├── evidencias/
+├── src/
+│   ├── evaluate.py
+│   ├── golden_set.json
+│   ├── hybrid_retriever.py
+│   ├── ingest_pinecone.py
+│   └── schemas.py
+├── tests/
+├── .env
 ├── .env.example
-└── README.md
+├── .gitignore
+├── docker-compose.yml
+├── Dockerfile
+├── README.md
+└── requirements.txt
 ```
 
 ---
