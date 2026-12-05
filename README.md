@@ -52,6 +52,22 @@ CURSO_AI_ENGINEERING_ENTREGA_FINAL/
 ├── data/
 │   └── dberrors.csv
 ├── evidencias/
+│   ├── Arize_Phoenix_01.png
+│   ├── Arize_Phoenix_02.png
+│   ├── Arize_Phoenix_03.png
+│   ├── docker_compose_build.png
+│   ├── docker_compose_logs.png
+│   ├── Prueba_01_comandos.png
+│   ├── Prueba_02_comandos.png
+│   ├── Prueba_02_logs_Docker.png
+│   ├── Prueba_03_comandos.png
+│   ├── Prueba_03_logs_Docker.png
+│   ├── Prueba_04_comandos.png
+│   ├── Prueba_04_logs_Docker.png
+│   ├── Traza_Arize_Phoenix_Caso_01_833a07b77c0cb31b241fb448e62b837a-span-8fcd833480070e74-2026-12-05T17-31-17.json
+│   ├── Traza_Arize_Phoenix_Caso_02_40695c2a585a8435852b097ccea4dc09-span-f5812982507562d4-2026-12-05T17-32-24.json
+│   ├── Traza_Arize_Phoenix_Caso_03_2a8e04a005b227aa46469b87e922ecec-span-8b8ae85bebcb60f2-2026-12-05T17-33-52.json
+│   └── Traza_Arize_Phoenix_Caso_04_d424e64c4ba098f2fdc445a84b4507f6-span-a5cbe4d9de0e9de7-2026-12-05T17-34-42.json
 ├── src/
 │   ├── evaluate.py
 │   ├── golden_set.json
@@ -220,4 +236,20 @@ curl -s http://localhost:8000/tasks/$JOB_ID | python3 -m json.tool
 * Ejecutar pruebas de carga concurrente:
   ```bash
   python3 load_test.py
+  ```
+  
+### 6. Observabilidad, Evaluación y Pruebas
+
+* Abrir `http://localhost:6006` en el navegador y verificar el proyecto `sql-errors-multi-agent` en Arize Phoenix (y `mi-api-agente-multi-agente` en LangSmith).
+* **Evidencias incluidas en `evidencias/`:**
+  * **Arranque y despliegue (`docker_compose_build.png`, `docker_compose_logs.png`):** evidencian la construcción y el levantamiento de los contenedores junto con los logs iniciales del servicio.
+  * **Pruebas funcionales y logs (`Prueba_01_comandos.png` a `Prueba_04_comandos.png` y `Prueba_02_logs_Docker.png` a `Prueba_04_logs_Docker.png`):** muestran las peticiones/respuestas de la API y el comportamiento de los nodos en Docker para cada caso probado.
+  * **Trazabilidad en Arize Phoenix (`Arize_Phoenix_01.png` a `Arize_Phoenix_03.png` y `Traza_Arize_Phoenix_Caso_01...` a `Caso_04...`):** respaldan la visualización en la interfaz y los JSON de trazas/spans exportados de cada ejecución.
+* Ejecutar evaluación sobre el golden set:
+  ```bash
+  python3 -m src.evaluate
+  ```
+* Ejecutar pruebas automatizadas:
+  ```bash
+  pytest
   ```
