@@ -1,0 +1,25 @@
+{
+  "id": "U3BhbjoxNzQx",
+  "name": "GET /tasks/{job_id}",
+  "context": {
+    "trace_id": "833a07b77c0cb31b241fb448e62b837a",
+    "span_id": "8fcd833480070e74"
+  },
+  "span_kind": "UNKNOWN",
+  "parent_id": null,
+  "start_time": "2026-12-05T17:15:22.323799+00:00",
+  "end_time": "2026-12-05T17:15:22.335969+00:00",
+  "status_code": "UNSET",
+  "status_message": "",
+  "attributes": {
+    "url.path": "/tasks/no-existe",
+    "url.scheme": "http",
+    "http.route": "/tasks/{job_id}",
+    "http.request.method": "GET",
+    "http.response.status_code": 404,
+    "network.protocol.version": "1.1",
+    "server.address": "localhost",
+    "server.port": 8000
+  },
+  "events": []
+}

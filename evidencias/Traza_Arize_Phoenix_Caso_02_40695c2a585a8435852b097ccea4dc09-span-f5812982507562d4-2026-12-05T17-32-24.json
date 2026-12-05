@@ -1,0 +1,29 @@
+{
+  "id": "U3BhbjoxNzUz",
+  "name": "LangGraph",
+  "context": {
+    "trace_id": "40695c2a585a8435852b097ccea4dc09",
+    "span_id": "f5812982507562d4"
+  },
+  "span_kind": "CHAIN",
+  "parent_id": "517af3ac7f8f40ed",
+  "start_time": "2026-12-05T17:17:13.863349+00:00",
+  "end_time": "2026-12-05T17:17:16.254126+00:00",
+  "status_code": "OK",
+  "status_message": "",
+  "attributes": {
+    "llm.input_messages.0.message.content": "Ejecutar una migración crítica en producción que altera la clave primaria y elimina filas duplicadas históricas en una tabla con millones de registros; requiere aprobación humana antes de aplicar.",
+    "llm.input_messages.0.message.role": "user",
+    "session.id": "66462684-6fec-4515-b5aa-d35b0fff8b81",
+    "metadata.thread_id": "66462684-6fec-4515-b5aa-d35b0fff8b81",
+    "metadata.ls_integration": "langgraph",
+    "metadata.LANGSMITH_ENDPOINT": "https://api.smith.langchain.com",
+    "metadata.LANGSMITH_TRACING": "true",
+    "metadata.LANGSMITH_PROJECT": "mi-api-agente-multi-agente",
+    "output.value": "{\"messages\": [{\"type\": \"human\", \"data\": {\"content\": \"Ejecutar una migración crítica en producción que altera la clave primaria y elimina filas duplicadas históricas en una tabla con millones de registros; requiere aprobación humana antes de aplicar.\", \"additional_kwargs\": {}, \"response_metadata\": {}, \"type\": \"human\", \"name\": null, \"id\": \"4a3bab2a-d1b3-45e0-b0bc-5728f5d79f7e\"}}], \"next_step\": \"hitl\", \"step_count\": 1, \"task_completed\": false, \"rubric_ok\": false, \"validation_feedback\": \"\", \"validation_retries\": 0}",
+    "output.mime_type": "application/json",
+    "input.value": "{\"messages\": [{\"type\": \"human\", \"data\": {\"content\": \"Ejecutar una migración crítica en producción que altera la clave primaria y elimina filas duplicadas históricas en una tabla con millones de registros; requiere aprobación humana antes de aplicar.\", \"additional_kwargs\": {}, \"response_metadata\": {}, \"type\": \"human\", \"name\": null, \"id\": \"4a3bab2a-d1b3-45e0-b0bc-5728f5d79f7e\"}}], \"next_step\": \"\", \"step_count\": 0, \"task_completed\": false, \"rubric_ok\": false, \"validation_feedback\": \"\", \"validation_retries\": 0}",
+    "input.mime_type": "application/json"
+  },
+  "events": []
+}

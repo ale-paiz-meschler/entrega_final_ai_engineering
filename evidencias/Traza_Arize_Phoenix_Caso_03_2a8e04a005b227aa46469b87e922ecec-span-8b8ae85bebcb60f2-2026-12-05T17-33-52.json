@@ -1,0 +1,29 @@
+{
+  "id": "U3BhbjoxODU3",
+  "name": "LangGraph",
+  "context": {
+    "trace_id": "2a8e04a005b227aa46469b87e922ecec",
+    "span_id": "8b8ae85bebcb60f2"
+  },
+  "span_kind": "CHAIN",
+  "parent_id": "6970bedc3562a368",
+  "start_time": "2026-12-05T17:20:23.223367+00:00",
+  "end_time": "2026-12-05T17:20:24.249974+00:00",
+  "status_code": "OK",
+  "status_message": "",
+  "attributes": {
+    "llm.input_messages.0.message.content": "Aplicar un script de limpieza destructiva (DELETE sin filtro de ventana temporal) sobre registros antiguos; requiere aprobación previa.",
+    "llm.input_messages.0.message.role": "user",
+    "session.id": "31cc90b6-22dc-4020-8c64-704a629b915e",
+    "metadata.thread_id": "31cc90b6-22dc-4020-8c64-704a629b915e",
+    "metadata.ls_integration": "langgraph",
+    "metadata.LANGSMITH_ENDPOINT": "https://api.smith.langchain.com",
+    "metadata.LANGSMITH_TRACING": "true",
+    "metadata.LANGSMITH_PROJECT": "mi-api-agente-multi-agente",
+    "output.value": "{\"messages\": [{\"type\": \"human\", \"data\": {\"content\": \"Aplicar un script de limpieza destructiva (DELETE sin filtro de ventana temporal) sobre registros antiguos; requiere aprobación previa.\", \"additional_kwargs\": {}, \"response_metadata\": {}, \"type\": \"human\", \"name\": null, \"id\": \"106f8558-dc28-4ce8-a69a-6c409188dd38\"}}], \"next_step\": \"hitl\", \"step_count\": 1, \"task_completed\": false, \"rubric_ok\": false, \"validation_feedback\": \"\", \"validation_retries\": 0}",
+    "output.mime_type": "application/json",
+    "input.value": "{\"messages\": [{\"type\": \"human\", \"data\": {\"content\": \"Aplicar un script de limpieza destructiva (DELETE sin filtro de ventana temporal) sobre registros antiguos; requiere aprobación previa.\", \"additional_kwargs\": {}, \"response_metadata\": {}, \"type\": \"human\", \"name\": null, \"id\": \"106f8558-dc28-4ce8-a69a-6c409188dd38\"}}], \"next_step\": \"\", \"step_count\": 0, \"task_completed\": false, \"rubric_ok\": false, \"validation_feedback\": \"\", \"validation_retries\": 0}",
+    "input.mime_type": "application/json"
+  },
+  "events": []
+}

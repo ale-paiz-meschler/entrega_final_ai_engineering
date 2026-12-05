@@ -1,0 +1,51 @@
+services:
+  redis:
+    image: redis/redis-stack:latest
+    container_name: redis_agente_cache
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: always
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    container_name: arizephoenix_traces
+    ports:
+      - "6006:6006"
+      - "4317:4317"
+    environment:
+      PHOENIX_SECRET: ${PHOENIX_SECRET:-mi_clave_secreta_de_phoenix_con_mas_de_32_caracteres_2026}
+    volumes:
+      - phoenix_data:/root/.phoenix
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: api_multi_agente
+    env_file:
+      - .env
+    environment:
+      REDIS_URL: redis://redis:6379
+      PHOENIX_COLLECTOR_ENDPOINT: http://phoenix:4317
+      PHOENIX_PROJECT_NAME: sql-errors-multi-agent
+      PHOENIX_ENABLE_AUTH: "false"
+    volumes:
+          - ./data:/app/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
+      phoenix:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  redis_data:
+  phoenix_data:
